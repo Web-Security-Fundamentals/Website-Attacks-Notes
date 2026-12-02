@@ -1,6 +1,6 @@
 # Web Security Fundamentals: Hacking Topics ###
 
-Welcome to the **Web Security Fundamentals** reference guide! This repository contains detailed, beginner-friendly explanations of 30 of the most critical web application vulnerabilities, categorized by topic. 
+Welcome to the **Web Security Fundamentals** reference guide! This repository contains detailed, beginner-friendly explanations of 30 of the most critical web application vulnerabilities, categorized by topic.. 
 
 ## How to Use This Guide ###
 1. **Navigate by Topic**: Below you will find a list of all the covered security topics. Open the corresponding folder to dive into that specific vulnerability.
